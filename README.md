@@ -1,6 +1,6 @@
 # Fala Comorg — link na bio
 
-Página de links do [@falacomorg](https://www.instagram.com/falacomorg/), perfil oficial do curso de Comunicação Organizacional da UTFPR Curitiba. É o endereço que vai na bio do Instagram: newsletter, notícias, o curso e os contatos num lugar só.
+Página de links do [@falacomorg](https://www.instagram.com/falacomorg/), projeto de estudantes de Comunicação Organizacional da UTFPR Curitiba, feito na disciplina de Produção Multimídia. Não é o canal oficial do curso. É o endereço que vai na bio do Instagram: newsletter, notícias, o curso e os contatos num lugar só.
 
 ## Como é feita
 
